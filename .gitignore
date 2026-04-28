@@ -1,0 +1,13 @@
+node_modules
+.DS_Store
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+data.json
+raw_data.json
+raw_data_v2.json
+niara_localstorage.json
+*.html
